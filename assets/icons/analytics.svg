@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="38" height="32" font-family="Segoe UI,Arial,sans-serif">
+<title>Analysis</title>
+<rect x="0" y="0" width="38" height="32" fill="#132033" rx="6" />
+<path d="M10 22V15M18 22V8M26 22V12" stroke="#58A6FF" stroke-width="2" fill="none" stroke-linejoin="round"/>
+
+</svg>

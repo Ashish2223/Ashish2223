@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 166" width="480" height="166" font-family="Segoe UI,Arial,sans-serif">
+<title>API and CSV data flow into SQLite</title>
+<rect x="0" y="0" width="480" height="166" fill="#101923" rx="12" />
+<rect x="0" y="0" width="6" height="166" fill="#58A6FF" rx="3" />
+<text x="26" y="37" font-size="19" font-weight="700" fill="#58A6FF" letter-spacing="2.1">DATA ENGINEERING</text>
+<text x="25" y="105" font-size="49" font-weight="700" fill="#f0f6fc" letter-spacing="-1">API + CSV</text>
+<text x="26" y="140" font-size="22" font-weight="500" fill="#C9D1D9" >repeatable imports</text>
+<g stroke="#58A6FF" fill="none" stroke-width="3"><path d="M307 60H328C352 60 335 94 360 94H380M307 128H328C352 128 335 94 360 94"/><ellipse cx="414" cy="68" rx="32" ry="11"/><path d="M382 68V119a32 11 0 0 0 64 0V68M382 93a32 11 0 0 0 64 0"/></g><circle cx="303" cy="60" r="7" fill="#00D9FF" /><circle cx="303" cy="128" r="7" fill="#A371F7" />
+</svg>

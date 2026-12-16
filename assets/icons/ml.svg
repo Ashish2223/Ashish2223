@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="38" height="32" font-family="Segoe UI,Arial,sans-serif">
+<title>Modeling</title>
+<rect x="0" y="0" width="38" height="32" fill="#132033" rx="6" />
+<path d="M8 19l8-9 6 6 8-9M8 24H30" stroke="#00D9FF" stroke-width="2" fill="none" stroke-linejoin="round"/>
+
+</svg>

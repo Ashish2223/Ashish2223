@@ -1,0 +1,38 @@
+name: Refresh contribution snake
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Ashish2223/Ashish2223' && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Check the generator and render snake
+        run: |
+          python3 -B -m unittest discover -s scripts
+          python3 -B scripts/activity.py snake
+      - name: Save only updated SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- assets/snake-light.svg assets/snake-dark.svg assets/calendar-light.svg assets/calendar-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh snake from public GitHub data"
+          gh auth setup-git
+          git push origin HEAD

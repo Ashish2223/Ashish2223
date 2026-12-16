@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="38" height="32" font-family="Segoe UI,Arial,sans-serif">
+<title>Tools</title>
+<rect x="0" y="0" width="38" height="32" fill="#132033" rx="6" />
+<path d="M9 8h20v16H9zM13 12l4 4-4 4M20 20h5" stroke="#bd9cff" stroke-width="2" fill="none" stroke-linejoin="round"/>
+
+</svg>

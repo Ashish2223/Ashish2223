@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 166" width="480" height="166" font-family="Segoe UI,Arial,sans-serif">
+<title>CO₂ emissions data, 59,620 rows</title>
+<rect x="0" y="0" width="480" height="166" fill="#101923" rx="12" />
+<rect x="0" y="0" width="6" height="166" fill="#00D9FF" rx="3" />
+<text x="26" y="37" font-size="19" font-weight="700" fill="#00D9FF" letter-spacing="2.1">REGRESSION</text>
+<text x="24" y="108" font-size="60" font-weight="700" fill="#f0f6fc" letter-spacing="-1">59,620</text>
+<text x="26" y="141" font-size="22" font-weight="500" fill="#C9D1D9" >country-year records</text>
+<g fill="none" stroke="#58a6ff" stroke-width="2"><circle cx="379" cy="83" r="60"/><ellipse cx="379" cy="83" rx="31" ry="60"/><path d="M319 83H439M327 53H431M327 113H431M379 23V143"/></g><circle cx="406" cy="53" r="5" fill="#00D9FF" /><circle cx="348" cy="83" r="5" fill="#00D9FF" /><circle cx="379" cy="113" r="5" fill="#A371F7" />
+</svg>

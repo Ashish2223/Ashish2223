@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 32" width="38" height="32" font-family="Segoe UI,Arial,sans-serif">
+<title>Pipelines</title>
+<rect x="0" y="0" width="38" height="32" fill="#132033" rx="6" />
+<path d="M7 10h7v7H7zM23 15h7v7h-7zM14 14h5v5h4" stroke="#58A6FF" stroke-width="2" fill="none" stroke-linejoin="round"/>
+
+</svg>
