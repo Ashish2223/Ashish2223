@@ -7,23 +7,21 @@
 
 **I’m Ashish, an engineering graduate and former data science intern based in India.** I build Python APIs and use SQL to answer business questions. I’m looking for entry-level **Forward Deployed Engineer**, **Data Engineer** and **Data Analyst** roles.
 
-## ConnectFlow · Delivery support automation
-
-**[Try the live demo](https://ashish2223.github.io/ConnectFlow/)** · [Source code](https://github.com/Ashish2223/ConnectFlow) · [Test results](https://github.com/Ashish2223/ConnectFlow/blob/main/docs/VALIDATION.md)
-
-What happens when a help desk saves a ticket but the confirmation never arrives? I built ConnectFlow so a support operator can retry the request without creating a second ticket.
-
-- **Plan and review.** I integrated Groq to turn plain English into a proposed workflow. The operator can edit the steps before saving and must approve each matching run.
-- **Recover from failures.** After a simulated timeout, the retry returned the original ticket receipt. In a separate outage test, the workflow resumed at the failed logistics alert.
-- **Notify the team.** I verified that an approved alert reached a real Slack test channel through an incoming webhook. Posting to Slack requires a separate confirmation.
-
-> **Try the recovery flow.** In the demo, select **Neil Das** → **Retry failed step** → **View outbox**. Run **#4** should have one ticket, one alert and one reply draft. The public demo uses fictional orders and resets on refresh. Groq and Slack are optional in the local app.
-
-Python · FastAPI · SQLite · Groq · Slack · [31 Python tests and browser checks](https://github.com/Ashish2223/ConnectFlow/actions/workflows/check.yml)
-
-## Data and machine learning projects
+## Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://ashish2223.github.io/ConnectFlow/"><picture>
+  <source media="(max-width: 760px)" srcset="assets/projects/connectflow-mobile.svg">
+  <img width="100%" src="assets/projects/connectflow.svg" alt="Try ConnectFlow. An operator approves an AI plan to create a ticket, alert logistics and draft a reply.">
+</picture></a>
+<p><strong><a href="https://github.com/Ashish2223/ConnectFlow">ConnectFlow · Delivery support automation</a></strong></p>
+<p>I built ConnectFlow to turn plain English into delivery workflows that support agents approve. When I simulated a lost confirmation, the retry found the original ticket and created <strong>zero duplicates</strong>.</p>
+<p>Python · FastAPI · SQLite · Groq · Slack</p>
+<a href="https://ashish2223.github.io/ConnectFlow/">Try the live demo</a> · <a href="https://github.com/Ashish2223/ConnectFlow/blob/main/docs/VALIDATION.md">Test results</a> · <a href="https://github.com/Ashish2223/ConnectFlow/actions/workflows/check.yml">31 Python tests + browser checks</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="assets/projects/fraud.png"><img width="100%" src="assets/projects/model.svg" alt="Open the test results for all three fraud models"></a>
