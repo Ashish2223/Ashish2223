@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 166" width="1000" height="166" font-family="Segoe UI,Arial,sans-serif">
+  <title>ConnectFlow delivery support workflow</title>
+  <rect width="1000" height="166" fill="#101923" rx="12"/>
+  <rect width="6" height="166" fill="#58A6FF" rx="3"/>
+  <text x="26" y="37" font-size="19" font-weight="700" fill="#58A6FF" letter-spacing="2.1">AI AUTOMATION</text>
+  <text x="23" y="105" font-size="49" font-weight="700" fill="#f0f6fc" letter-spacing="-1.6">ConnectFlow</text>
+  <text x="26" y="141" font-size="22" font-weight="500" fill="#C9D1D9">delivery support</text>
+  <g transform="translate(412 65)">
+    <g transform="scale(1)" stroke="#bd9cff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#172737" stroke-width="2"/>
+      <g stroke-width="2.5"><path d="M-4 -12 Q-3 -2 7 0 Q-3 2 -4 12 Q-6 2 -15 0 Q-6 -2 -4 -12Z M10 -15V-7 M6 -11H14 M11 6V12 M8 9H14"/></g>
+    </g>
+    <text y="66" text-anchor="middle" font-size="20" font-weight="600" fill="#C9D1D9">AI plan</text>
+  </g>
+  <path d="M448 65h51m-7 -6 7 6 -7 6" stroke="#627e98" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(539 65)">
+    <g transform="scale(1)" stroke="#58A6FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#172737" stroke-width="2"/>
+      <g stroke-width="2.5"><path d="M0 -15 13 -10V-1Q13 9 0 16Q-13 9 -13 -1V-10Z M-6 0 -2 4 6 -5"/></g>
+    </g>
+    <text y="66" text-anchor="middle" font-size="20" font-weight="600" fill="#C9D1D9">Approval</text>
+  </g>
+  <path d="M575 65h51m-7 -6 7 6 -7 6" stroke="#627e98" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(666 65)">
+    <g transform="scale(1)" stroke="#00D9FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#172737" stroke-width="2"/>
+      <g stroke-width="2.5"><path d="M-15 -10H15V-4A4 4 0 0 0 15 4V10H-15V4A4 4 0 0 0 -15 -4Z M5 -9V-6 M5 -1V1 M5 6V9"/></g>
+    </g>
+    <text y="66" text-anchor="middle" font-size="20" font-weight="600" fill="#C9D1D9">Ticket</text>
+  </g>
+  <path d="M702 65h51m-7 -6 7 6 -7 6" stroke="#627e98" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(793 65)">
+    <g transform="scale(1)" stroke="#58A6FF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#172737" stroke-width="2"/>
+      <g stroke-width="2.5"><path d="M-13 8Q-9 4 -9 -3A9 9 0 0 1 9 -3Q9 4 13 8Z M-3 13Q0 17 3 13 M0 -15V-12"/></g>
+    </g>
+    <text y="66" text-anchor="middle" font-size="20" font-weight="600" fill="#C9D1D9">Alert</text>
+  </g>
+  <path d="M829 65h51m-7 -6 7 6 -7 6" stroke="#627e98" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(920 65)">
+    <g transform="scale(1)" stroke="#bd9cff" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#172737" stroke-width="2"/>
+      <g stroke-width="2.5"><rect x="-15" y="-11" width="30" height="22" rx="4"/><path d="M-14 -8 0 2 14 -8"/></g>
+    </g>
+    <text y="66" text-anchor="middle" font-size="20" font-weight="600" fill="#C9D1D9">Reply draft</text>
+  </g>
+</svg>
