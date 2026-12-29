@@ -16,9 +16,9 @@
   <source media="(max-width: 760px)" srcset="assets/projects/connectflow-mobile.svg">
   <img width="100%" src="assets/projects/connectflow.svg" alt="Try ConnectFlow. An operator approves an AI plan to create a ticket, alert logistics and draft a reply.">
 </picture></a>
-<p><strong><a href="https://github.com/Ashish2223/ConnectFlow">ConnectFlow · Delivery support automation</a></strong></p>
-<p>I built ConnectFlow to turn plain English into delivery workflows that support agents approve. When I simulated a lost confirmation, the retry found the original ticket and created <strong>zero duplicates</strong>.</p>
-<p>Python · FastAPI · SQLite · Groq · Slack</p>
+<p><strong><a href="https://github.com/Ashish2223/ConnectFlow">ConnectFlow · AI-assisted delivery support</a></strong></p>
+<p>I built ConnectFlow so support agents can review a delayed order, open a ticket and draft a reply in one place. Groq turns instructions into a workflow for human approval. In a simulated timeout, the retry recovered the original ticket with <strong>zero duplicates</strong>.</p>
+<p>Python · FastAPI · SQLite · Groq · Slack webhooks</p>
 <a href="https://ashish2223.github.io/ConnectFlow/">Try the live demo</a> · <a href="https://github.com/Ashish2223/ConnectFlow/blob/main/docs/VALIDATION.md">Test results</a> · <a href="https://github.com/Ashish2223/ConnectFlow/actions/workflows/check.yml">31 Python tests + browser checks</a>
 </td>
 </tr>
@@ -59,10 +59,14 @@
 ## Technical skills
 
 <table>
-<tr><td width="28%"><img src="assets/icons/code.svg" width="30" align="middle" alt=""> <strong>Engineering</strong></td><td>Python, FastAPI, Pydantic, REST APIs, webhooks, JavaScript</td></tr>
-<tr><td width="28%"><img src="assets/icons/db.svg" width="30" align="middle" alt=""> <strong>Data pipelines</strong></td><td>SQL joins, CTEs, window functions, SQLite, CSV validation, ETL</td></tr>
-<tr><td width="28%"><img src="assets/icons/tools.svg" width="30" align="middle" alt=""> <strong>Testing &amp; delivery</strong></td><td>GitHub Actions, Docker, pytest, unittest, Playwright</td></tr>
-<tr><td width="28%"><img src="assets/icons/ml.svg" width="30" align="middle" alt=""> <strong>AI &amp; ML</strong></td><td>Groq, structured LLM outputs, scikit-learn, XGBoost, SHAP</td></tr>
+<tr><td width="28%"><img src="assets/icons/tools.svg" width="30" align="middle" alt=""> <strong>FDE &amp; solution design</strong></td><td>Mapping support workflows, prototyping approval steps, defining acceptance criteria and preparing technical demos</td></tr>
+<tr><td width="28%"><img src="assets/icons/code.svg" width="30" align="middle" alt=""> <strong>Full-stack development</strong></td><td>Python, FastAPI, JavaScript, HTML, CSS, SQLite</td></tr>
+<tr><td width="28%"><img src="assets/icons/db.svg" width="30" align="middle" alt=""> <strong>System integration</strong></td><td>REST APIs, webhook ingestion, Slack integration, Pydantic request validation</td></tr>
+<tr><td width="28%"><img src="assets/icons/tools.svg" width="30" align="middle" alt=""> <strong>Reliability &amp; debugging</strong></td><td>HTTP error diagnosis, activity log analysis, idempotent retries and partial failure recovery</td></tr>
+<tr><td width="28%"><img src="assets/icons/ml.svg" width="30" align="middle" alt=""> <strong>Applied AI</strong></td><td>Groq API, structured LLM outputs, schema validation and human approval</td></tr>
+<tr><td width="28%"><img src="assets/icons/db.svg" width="30" align="middle" alt=""> <strong>Data pipelines</strong></td><td>SQL joins, CTEs, window functions, CSV validation, ETL</td></tr>
+<tr><td width="28%"><img src="assets/icons/tools.svg" width="30" align="middle" alt=""> <strong>Testing &amp; delivery</strong></td><td>Git, GitHub Actions CI, Docker, pytest, unittest, Playwright</td></tr>
+<tr><td width="28%"><img src="assets/icons/ml.svg" width="30" align="middle" alt=""> <strong>Machine learning</strong></td><td>scikit-learn, XGBoost, feature engineering, model evaluation, SHAP</td></tr>
 <tr><td width="28%"><img src="assets/icons/analytics.svg" width="30" align="middle" alt=""> <strong>Analysis</strong></td><td>pandas, NumPy, SciPy, cohort analysis, customer segmentation</td></tr>
 <tr><td width="28%"><img src="assets/icons/bi.svg" width="30" align="middle" alt=""> <strong>Reporting</strong></td><td>Power BI, DAX, Excel, Matplotlib, star schemas</td></tr>
 </table>
